@@ -41,7 +41,6 @@ If you name the repository `YOUR-USERNAME.github.io`, GitHub will instead publis
 
 ## Before you go live
 
-- Replace the placeholder contact address `hello@example.com` (marked **TODO** in the footer and on the Community and Get involved pages) with a real email you monitor.
 - Skim the resource list on `resources.html` and remove or update any link that no longer feels right.
 - This site shares public information and community plans only. It is not a substitute for professional or emergency care.
 
