@@ -525,7 +525,7 @@ main {
 
 /* Page header (interior pages) */
 .page-header {
-  padding: 2.5rem 0 0.5rem;
+  padding: 2.5rem 0 2rem;
 }
 
 .page-header .lede {
@@ -604,4 +604,211 @@ main {
   html:focus-within {
     scroll-behavior: auto;
   }
+}
+
+
+/* Forms */
+button.button {
+  font-family: inherit;
+  font-size: inherit;
+  cursor: pointer;
+}
+
+.note-form-panel {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 1.6rem 1.35rem 1.7rem;
+  max-width: 42rem;
+}
+
+@media (min-width: 800px) {
+  .note-form-panel {
+    padding: 2rem 2.15rem 2.1rem;
+  }
+}
+
+.note-form-panel h2 {
+  margin-top: 0;
+}
+
+.note-form-panel .section-intro {
+  margin-bottom: 1.25rem;
+}
+
+.note-form {
+  display: grid;
+  gap: 1.15rem;
+}
+
+.note-form .field {
+  margin: 0;
+}
+
+.note-form label {
+  display: block;
+  font-weight: 600;
+  color: var(--ink);
+  margin-bottom: 0.4rem;
+}
+
+.note-form .req,
+.note-form .optional {
+  font-weight: 500;
+  color: var(--ink-soft);
+}
+
+.note-form input[type="text"],
+.note-form textarea {
+  width: 100%;
+  font-family: inherit;
+  font-size: 1.125rem;
+  line-height: 1.5;
+  color: var(--ink);
+  background: #fffdf9;
+  border: 1px solid var(--line);
+  border-radius: 0.7rem;
+  padding: 0.7rem 0.85rem;
+}
+
+.note-form textarea {
+  min-height: 10rem;
+  resize: vertical;
+  font-family: var(--font-serif);
+  line-height: 1.55;
+}
+
+.note-form input[type="text"]::placeholder,
+.note-form textarea::placeholder {
+  color: #7a6d62;
+  opacity: 1;
+}
+
+.note-form input[type="text"]:hover,
+.note-form textarea:hover {
+  border-color: #c4b39c;
+}
+
+.note-form input[type="text"]:focus,
+.note-form textarea:focus,
+.note-form input[type="checkbox"]:focus {
+  outline: none;
+}
+
+.note-form input[type="text"]:focus-visible,
+.note-form textarea:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+  border-color: var(--terracotta);
+}
+
+.hint {
+  margin: 0.4rem 0 0;
+  font-size: 0.95rem;
+  color: var(--ink-soft);
+}
+
+/* Honeypot — visually hidden, still in the DOM for spam filtering */
+.honey {
+  position: absolute;
+  left: -10000px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.field-check {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.7rem;
+}
+
+.field-check input[type="checkbox"] {
+  flex-shrink: 0;
+  width: 1.25rem;
+  height: 1.25rem;
+  margin: 0.28rem 0 0;
+  accent-color: var(--terracotta);
+  cursor: pointer;
+}
+
+.field-check input[type="checkbox"]:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+
+.field-check label {
+  margin: 0;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+/* Approved notes — soft paper letters */
+.notes-grid {
+  display: grid;
+  gap: 1.15rem;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 800px) {
+  .notes-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.note-card {
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.55), transparent 2.2rem),
+    #fffaf3;
+  border: 1px solid var(--line);
+  border-radius: 0.2rem 0.9rem 0.9rem 0.25rem;
+  box-shadow:
+    0 8px 20px rgba(36, 28, 22, 0.06),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.65);
+  padding: 1.5rem 1.4rem 1.3rem 1.55rem;
+  position: relative;
+}
+
+.note-card::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.7rem;
+  bottom: 0.7rem;
+  width: 0.28rem;
+  background: var(--terracotta-soft);
+  border-radius: 0 2px 2px 0;
+}
+
+.note-body {
+  font-family: var(--font-serif);
+  font-size: 1.12rem;
+  line-height: 1.55;
+  color: var(--ink);
+  margin: 0;
+}
+
+.note-sign {
+  margin: 1rem 0 0;
+  font-style: italic;
+  color: var(--ink-soft);
+}
+
+.note-card.is-placeholder {
+  background: transparent;
+  border-style: dashed;
+  box-shadow: none;
+  max-width: 28rem;
+}
+
+.note-card.is-placeholder::before {
+  display: none;
+}
+
+.note-card.is-placeholder .note-body {
+  font-family: var(--font-sans);
+  color: var(--ink-soft);
+  font-size: 1.05rem;
 }

@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Community — A Home for Inner Peace</title>
-  <meta name="description" content="A moderated community chat is coming soon. Join the waitlist for A Home for Inner Peace.">
+  <title>Notes from the Community — A Home for Inner Peace</title>
+  <meta name="description" content="Leave an anonymous note, or read notes from the community at A Home for Inner Peace. Every note is reviewed by a person before it is shared.">
   <meta name="theme-color" content="#f3ebe1">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -31,7 +31,7 @@
         <ul>
           <li><a href="index.html">Home</a></li>
           <li><a href="resources.html">Resources</a></li>
-          <li><a href="community.html" aria-current="page">Community</a></li>
+          <li><a href="community.html" aria-current="page">Notes</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="get-involved.html">Get involved</a></li>
         </ul>
@@ -42,36 +42,72 @@
   <main id="main">
     <header class="page-header">
       <div class="wrap">
-        <p class="eyebrow">Community</p>
-        <h1>A room we will open carefully.</h1>
-        <p class="lede">The community chat is not live yet. We want it to feel like a living room, not a noisy hallway — and that means waiting until there is enough support to moderate it with care.</p>
+        <p class="eyebrow">Notes</p>
+        <h1>Notes from the Community</h1>
+        <p class="lede">This is a quiet place to leave a short letter for someone who might need it, or to read what others have offered. Notes are anonymous, written with kindness in mind, and reviewed by a person before they are shared.</p>
+        <p class="lede">This page is not for emergencies. If you are in crisis, call or text <a href="https://988lifeline.org/">988</a>. If this is an emergency, call 911.</p>
       </div>
     </header>
 
-    <section class="section">
+    <section class="section" aria-labelledby="leave-note-heading">
       <div class="wrap">
-        <div class="split two">
-          <article class="card">
-            <span class="badge badge-soon">Coming soon</span>
-            <h2>Moderated chat</h2>
-            <p>When it opens, this will be a place to ask questions, share what is heavy, and sit with people who understand — young adults, newly diagnosed folks, neurodivergent adults, siblings, grandparents raising grandchildren, students, and anyone else who has been looking for a gentler community.</p>
-          </article>
-          <article class="card">
-            <span class="badge badge-later">Later on</span>
-            <h2>Video support groups</h2>
-            <p>Live groups are part of the longer hope, once there are volunteers or student interns who can hold that space well. We are not starting there, and we will not rush it.</p>
-          </article>
-        </div>
+        <div class="note-form-panel">
+          <h2 id="leave-note-heading">Leave a note</h2>
+          <p class="section-intro">You do not need to share your name or email. A person will read what you write with care before anything is posted here.</p>
+          <form class="note-form" action="https://formsubmit.co/ahomeforinnerpeace2026@gmail.com" method="POST">
+            <input type="hidden" name="_subject" value="New anonymous note for A Home for Inner Peace">
+            <input type="hidden" name="_captcha" value="true">
+            <input type="hidden" name="_template" value="table">
+            <input type="hidden" name="_next" value="https://ahomeforinnerpeace2026.github.io/thank-you.html">
+            <div class="honey" aria-hidden="true">
+              <label for="website">Leave this blank</label>
+              <input type="text" id="website" name="_honey" tabindex="-1" autocomplete="off">
+            </div>
 
-        <div class="callout callout-warm mt">
-          <h2>Join the waitlist</h2>
-          <p>If you would like a note when the chat opens, send a short email. Tell us only what you are comfortable sharing. There is no cost, and joining the list does not commit you to anything.</p>
-          <p class="mt"><a class="button button-primary" href="mailto:ahomeforinnerpeace2026@gmail.com?subject=Waitlist%20%E2%80%94%20A%20Home%20for%20Inner%20Peace">Email to join the waitlist</a></p>
-        </div>
+            <div class="field">
+              <label for="note">Your note <span class="req">(required)</span></label>
+              <textarea id="note" name="note" required maxlength="1500" rows="8" placeholder="Write a short, kind note. You can share a hope, a hard day, or a few words for someone who needs them."></textarea>
+              <p class="hint">Up to about 1,500 characters.</p>
+            </div>
 
-        <div class="callout callout-alert mt">
-          <h2>What this space is not</h2>
-          <p>Even after the chat opens, A Home for Inner Peace will not be a substitute for therapy, medical care, or emergency services. If you are in crisis, call or text 988. If this is an emergency, call 911.</p>
+            <div class="field">
+              <label for="signature">Signed as <span class="optional">(optional)</span></label>
+              <input type="text" id="signature" name="signature" maxlength="80" placeholder="a friend" autocomplete="off">
+              <p class="hint">Please do not use your real name. A first initial, a nickname, or “a friend” is enough.</p>
+            </div>
+
+            <div class="field field-check">
+              <input type="checkbox" id="consent" name="consent" value="yes" required>
+              <label for="consent">I agree that this note may be shared anonymously on this page after a person has reviewed it. <span class="req">(required)</span></label>
+            </div>
+
+            <div class="field">
+              <button class="button button-primary" type="submit">Send this note</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="approved-notes-heading">
+      <div class="wrap">
+        <h2 id="approved-notes-heading">Approved notes</h2>
+        <p class="section-intro">These are notes that have been read and approved. Nothing appears here until then.</p>
+        <div class="notes-grid">
+          <!--
+            To add an approved note, copy the card below, remove the is-placeholder
+            class, and replace the text. Do not invent a note or post one until it
+            has been reviewed and approved. If the writer left a signature, keep it
+            in the .note-sign line; if they did not, omit that line.
+
+          <article class="note-card">
+            <p class="note-body">The approved note goes here.</p>
+            <p class="note-sign">— a friend</p>
+          </article>
+          -->
+          <article class="note-card is-placeholder">
+            <p class="note-body">The first notes will appear here soon.</p>
+          </article>
         </div>
       </div>
     </section>

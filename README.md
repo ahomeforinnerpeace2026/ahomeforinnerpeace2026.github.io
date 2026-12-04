@@ -2,7 +2,7 @@
 
 A free, hand-coded static website for a warm online community of care. There is no build step, no framework, and no JavaScript required.
 
-The site includes a welcome page, a resource hub of national organizations, a community waitlist page, an about page, and a get-involved page.
+The site includes a welcome page, a resource hub of national organizations, a page of anonymous community notes, an about page, and a get-involved page.
 
 ## Preview the site on your computer
 
@@ -48,7 +48,8 @@ If you name the repository `YOUR-USERNAME.github.io`, GitHub will instead publis
 
 - `index.html` — home and welcome
 - `resources.html` — resource hub
-- `community.html` — chat waitlist
+- `community.html` — anonymous community notes (reviewed before they are shared)
+- `thank-you.html` — confirmation after leaving a note
 - `about.html` — the project’s story
 - `get-involved.html` — volunteer and support
 - `styles.css` — shared styles
