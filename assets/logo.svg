@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" role="img" aria-labelledby="logoTitle logoDesc">
+  <title id="logoTitle">A Home for Inner Peace</title>
+  <desc id="logoDesc">A simple house with a warmly lit doorway</desc>
+  <circle cx="40" cy="40" r="38" fill="#F3E6D4"/>
+  <path d="M14 40.5 L40 16 L66 40.5" fill="none" stroke="#6B2C1D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M20 39.5 V64.5 H60 V39.5" fill="#FFF9F3" stroke="#6B2C1D" stroke-width="3.2" stroke-linejoin="round"/>
+  <path d="M35 64.5 V48.5 C35 44.2 37.8 41.5 40 41.5 C42.2 41.5 45 44.2 45 48.5 V64.5" fill="#F0C9A0" stroke="#6B2C1D" stroke-width="2.6" stroke-linejoin="round"/>
+  <rect x="25" y="46" width="7" height="7" rx="1.2" fill="#E8C56A" stroke="#6B2C1D" stroke-width="1.8"/>
+  <rect x="48" y="46" width="7" height="7" rx="1.2" fill="#E8C56A" stroke="#6B2C1D" stroke-width="1.8"/>
+</svg>
