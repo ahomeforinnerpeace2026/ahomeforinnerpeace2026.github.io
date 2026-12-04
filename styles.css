@@ -790,6 +790,10 @@ button.button {
   margin: 0;
 }
 
+.note-body + .note-body {
+  margin-top: 0.8rem;
+}
+
 .note-sign {
   margin: 1rem 0 0;
   font-style: italic;
