@@ -47,10 +47,13 @@ If you name the repository `YOUR-USERNAME.github.io`, GitHub will instead publis
 ## What’s in this folder
 
 - `index.html` — home and welcome
-- `resources.html` — resource hub
+- `resources.html` — resource hub, including a “Start here” guide
 - `community.html` — anonymous community notes (reviewed before they are shared)
 - `thank-you.html` — confirmation after leaving a note
 - `about.html` — the project’s story
 - `get-involved.html` — volunteer and support
+- `privacy.html` — plain-language privacy page
 - `styles.css` — shared styles
+- `sitemap.xml` and `robots.txt` — search engine files
 - `assets/logo.svg` and `assets/favicon.svg` — simple house mark
+- `assets/og-image.png` — preview image used when the site is shared
