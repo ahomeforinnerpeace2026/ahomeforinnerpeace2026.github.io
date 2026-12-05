@@ -971,3 +971,30 @@ button.button {
 .prose h2:first-child {
   margin-top: 0;
 }
+
+/* Intro video tour */
+.tour .section-intro {
+  margin-bottom: 1.25rem;
+}
+
+.tour-video {
+  margin: 0;
+}
+
+.tour-video video {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  aspect-ratio: 16 / 9;
+  background: var(--parchment, #f3e6d4);
+  border: 1px solid var(--line);
+  border-radius: calc(var(--radius) + 0.25rem);
+  box-shadow: var(--shadow);
+}
+
+.tour-video figcaption {
+  margin: 0.7rem 0 0;
+  font-size: 0.95rem;
+  color: var(--ink-soft);
+}
