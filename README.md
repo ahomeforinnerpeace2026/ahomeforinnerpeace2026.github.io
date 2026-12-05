@@ -57,3 +57,5 @@ If you name the repository `YOUR-USERNAME.github.io`, GitHub will instead publis
 - `sitemap.xml` and `robots.txt` — search engine files
 - `assets/logo.svg` and `assets/favicon.svg` — simple house mark
 - `assets/og-image.png` — preview image used when the site is shared
+- `es/` — Spanish copies of every page (`es/index.html`, `es/resources.html`, `es/community.html`, `es/about.html`, `es/get-involved.html`, `es/privacy.html`, `es/thank-you.html`)
+- `assets/intro.es.vtt` — Spanish subtitles for the intro video

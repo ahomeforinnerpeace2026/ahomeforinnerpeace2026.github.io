@@ -6,6 +6,9 @@
   <title>Notes from the Community — A Home for Inner Peace</title>
   <meta name="description" content="Leave an anonymous note, or read notes from the community at A Home for Inner Peace. Every note is reviewed by a person before it is shared.">
   <link rel="canonical" href="https://ahomeforinnerpeace2026.github.io/community.html">
+  <link rel="alternate" hreflang="en" href="https://ahomeforinnerpeace2026.github.io/community.html">
+  <link rel="alternate" hreflang="es" href="https://ahomeforinnerpeace2026.github.io/es/community.html">
+  <link rel="alternate" hreflang="x-default" href="https://ahomeforinnerpeace2026.github.io/community.html">
   <meta name="theme-color" content="#f3ebe1">
   <meta property="og:title" content="Notes from the Community — A Home for Inner Peace">
   <meta property="og:description" content="Leave an anonymous note, or read notes from the community at A Home for Inner Peace. Every note is reviewed by a person before it is shared.">
@@ -17,6 +20,7 @@
   <meta property="og:image:alt" content="A Home for Inner Peace — A free online community of care">
   <meta property="og:site_name" content="A Home for Inner Peace">
   <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="es_LA">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Notes from the Community — A Home for Inner Peace">
   <meta name="twitter:description" content="Leave an anonymous note, or read notes from the community at A Home for Inner Peace. Every note is reviewed by a person before it is shared.">
@@ -39,10 +43,9 @@
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
-  <div class="crisis-banner">
-    If you are in crisis, call or text <a href="https://988lifeline.org/">988</a>.
-    In an emergency, call 911. This site is not a substitute for professional or emergency care.
-  </div>
+  <section class="crisis-banner" aria-label="If you need help now">
+    If you are in crisis, call or text <a href="https://988lifeline.org/" aria-label="988 Suicide and Crisis Lifeline website">988</a>. In an emergency, call 911. Teens and young adults: see the <a href="resources.html#teens">teen crisis lines</a>. This site is not a substitute for professional or emergency care.
+  </section>
   <header class="site-header">
     <div class="header-inner">
       <a class="wordmark" href="index.html">
@@ -61,31 +64,39 @@
           <li><a href="get-involved.html">Get involved</a></li>
         </ul>
       </nav>
+      <nav class="lang-switch" aria-label="Language"><span class="lang-current" lang="en" aria-current="true">English</span><span class="lang-sep" aria-hidden="true">|</span><a href="es/community.html" lang="es" hreflang="es">Español</a></nav>
     </div>
   </header>
 
-  <main id="main">
+  <main id="main" tabindex="-1">
     <header class="page-header">
       <div class="wrap">
         <p class="eyebrow">Notes</p>
         <h1>Notes from the Community</h1>
         <p class="lede">This is a quiet place to leave a short letter for someone who might need it, or to read what others have offered. Notes are anonymous, written with kindness in mind, and reviewed by a person before they are shared.</p>
-        <p class="lede">This page is not for emergencies. If you are in crisis, call or text <a href="https://988lifeline.org/">988</a>. If this is an emergency, call 911.</p>
+        <p class="lede">This page is not for emergencies. If you are in crisis, call or text <a href="https://988lifeline.org/" aria-label="988 Suicide and Crisis Lifeline website">988</a>. If this is an emergency, call 911.</p>
       </div>
     </header>
 
     <section class="section" aria-labelledby="leave-note-heading">
       <div class="wrap">
+        <div class="callout callout-warm who-note">
+          <h2 id="who-heading">Who can write here</h2>
+          <p>This space is for people ages 13 and up. If you are under 18, please consider talking with a trusted adult too, such as a parent, relative, teacher, or counselor.</p>
+          <p>Whatever your age, never share your name, school, location, or social media handles in a note.</p>
+        </div>
+
         <div class="guidelines">
           <h2 id="guidelines-heading">Before you write</h2>
           <p>A few gentle guidelines help keep this space kind and safe for everyone.</p>
           <ul>
             <li>Please write with kindness and encouragement.</li>
             <li>Please do not include names, contact information, or other details that could identify you or anyone else.</li>
+            <li>Please do not mention your school, town, or other location, or your social media handles or anyone else’s.</li>
             <li>Please do not offer medical, legal, or medication advice.</li>
             <li>Please do not send anything hateful, graphic, or promotional.</li>
             <li>Every note is reviewed by a person. Not every note is posted, and a note may be lightly edited for privacy or length.</li>
-            <li>If you are in crisis, please call or text <a href="https://988lifeline.org/">988</a>. In an emergency, call 911. Notes are not monitored in real time.</li>
+            <li>If you are in crisis, please call or text <a href="https://988lifeline.org/" aria-label="988 Suicide and Crisis Lifeline website">988</a>. In an emergency, call 911. Notes are not monitored in real time.</li>
           </ul>
         </div>
 
@@ -104,20 +115,22 @@
 
             <div class="field">
               <label for="note">Your note <span class="req">(required)</span></label>
-              <textarea id="note" name="note" required maxlength="1500" rows="8" placeholder="Write a short, kind note. You can share a hope, a hard day, or a few words for someone who needs them."></textarea>
-              <p class="hint">Up to about 1,500 characters.</p>
+              <textarea id="note" name="note" required aria-describedby="note-hint form-help" maxlength="1500" rows="8" placeholder="Write a short, kind note. You can share a hope, a hard day, or a few words for someone who needs them."></textarea>
+              <p class="hint" id="note-hint">Up to about 1,500 characters.</p>
             </div>
 
             <div class="field">
               <label for="signature">Signed as <span class="optional">(optional)</span></label>
-              <input type="text" id="signature" name="signature" maxlength="80" placeholder="a friend" autocomplete="off">
-              <p class="hint">Please do not use your real name. A first initial, a nickname, or “a friend” is enough.</p>
+              <input type="text" id="signature" name="signature" aria-describedby="signature-hint" maxlength="80" placeholder="a friend" autocomplete="off">
+              <p class="hint" id="signature-hint">Please do not use your real name. A first initial, a nickname, or “a friend” is enough.</p>
             </div>
 
             <div class="field field-check">
-              <input type="checkbox" id="consent" name="consent" value="yes" required>
+              <input type="checkbox" id="consent" name="consent" value="yes" required aria-describedby="form-help">
               <label for="consent">I agree that this note may be shared anonymously on this page after a person has reviewed it. <span class="req">(required)</span></label>
             </div>
+
+            <p class="hint" id="form-help">Fields marked “required” must be filled in before the note can be sent. If one is missing, your browser will point to it.</p>
 
             <div class="field">
               <button class="button button-primary" type="submit">Send this note</button>
@@ -160,11 +173,11 @@
       <div>
         <h2>A Home for Inner Peace</h2>
         <p>A free online community of care. Starting small, with the hope of growing into a physical home someday.</p>
-        <p>Contact: <a href="mailto:ahomeforinnerpeace2026@gmail.com">ahomeforinnerpeace2026@gmail.com</a></p>
+        <p>Contact: <a class="footer-email" href="mailto:ahomeforinnerpeace2026@gmail.com">ahomeforinnerpeace2026@gmail.com</a></p>
       </div>
       <div>
         <h2>If you need help now</h2>
-        <p>Call or text <a href="https://988lifeline.org/">988</a> for the Suicide &amp; Crisis Lifeline. Call 911 in an emergency. This website is not a substitute for professional or emergency care.</p>
+        <p>Call or text <a href="https://988lifeline.org/" aria-label="988 Suicide and Crisis Lifeline website">988</a> for the Suicide &amp; Crisis Lifeline. Call 911 in an emergency. This website is not a substitute for professional or emergency care.</p>
       </div>
     </div>
     <div class="wrap footer-bottom">

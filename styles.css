@@ -998,3 +998,330 @@ button.button {
   font-size: 0.95rem;
   color: var(--ink-soft);
 }
+
+
+/* ===== Version 2: language switch, teen section, transcript, accessibility ===== */
+
+html {
+  scroll-padding-top: 1rem;
+}
+
+main:focus {
+  outline: none;
+}
+
+/* Focus on dark backgrounds */
+.crisis-banner :focus-visible {
+  outline-color: #fff6e8;
+}
+
+.skip-link:focus-visible {
+  outline: 3px solid var(--lamp);
+  outline-offset: 2px;
+}
+
+/* Header: brand, primary nav, language switch */
+.lang-switch {
+  display: flex;
+  align-items: center;
+  gap: 0.1rem;
+  font-size: 1rem;
+}
+
+.lang-switch a,
+.lang-switch .lang-current {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 0.65rem;
+  border-radius: 999px;
+}
+
+.lang-switch a {
+  color: var(--terracotta);
+  font-weight: 500;
+}
+
+.lang-switch a:hover {
+  background: var(--terracotta-soft);
+  color: var(--terracotta-hover);
+}
+
+.lang-switch .lang-current {
+  font-weight: 600;
+  color: var(--ink);
+  background: var(--bg-deep);
+}
+
+.lang-switch .lang-sep {
+  color: var(--ink-soft);
+}
+
+@media (min-width: 960px) {
+  .header-inner {
+    flex-wrap: nowrap;
+    gap: 0.85rem 1.25rem;
+  }
+
+  .site-nav {
+    margin-left: auto;
+  }
+}
+
+@media (max-width: 959px) {
+  .site-header {
+    position: static;
+  }
+
+  .header-inner {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    grid-template-areas:
+      "brand lang"
+      "nav nav";
+    gap: 0.6rem 0.75rem;
+    align-items: center;
+  }
+
+  .wordmark {
+    grid-area: brand;
+    min-width: 0;
+  }
+
+  .lang-switch {
+    grid-area: lang;
+  }
+
+  .site-nav {
+    grid-area: nav;
+  }
+
+  .site-nav ul {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 0.35rem;
+  }
+
+  .site-nav li:nth-child(-n + 3) {
+    grid-column: span 2;
+  }
+
+  .site-nav li:nth-child(n + 4) {
+    grid-column: span 3;
+  }
+
+  .site-nav a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 0.4rem 0.4rem;
+    text-align: center;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    font-size: 1rem;
+  }
+
+  .site-nav a[aria-current="page"] {
+    border-color: var(--terracotta);
+  }
+}
+
+@media (min-width: 600px) and (max-width: 959px) {
+  .site-nav ul {
+    grid-template-columns: repeat(5, 1fr);
+  }
+
+  .site-nav li:nth-child(n) {
+    grid-column: span 1;
+  }
+}
+
+@media (max-width: 420px) {
+  .wordmark img,
+  .wordmark svg {
+    width: 2.5rem;
+    height: 2.5rem;
+  }
+
+  .wordmark-text strong {
+    font-size: 1.05rem;
+  }
+
+  .lang-switch a,
+  .lang-switch .lang-current {
+    padding: 0 0.45rem;
+    font-size: 0.95rem;
+  }
+}
+
+/* Tap targets of at least 44px for stand-alone links */
+.jump-nav a {
+  min-height: 44px;
+}
+
+.resource h3 a,
+.resource h4 a {
+  display: inline-block;
+  padding: 0.65rem 0;
+  margin: -0.65rem 0;
+}
+
+.footer-links a,
+.footer-email {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.site-footer p {
+  margin-bottom: 0.4rem;
+}
+
+/* Teen crisis lines inside the crisis section */
+.subgroup {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px dashed #c9ad8a;
+  scroll-margin-top: 1rem;
+}
+
+.subgroup h3 {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  line-height: 1.25;
+  font-size: clamp(1.3rem, 2.5vw, 1.55rem);
+  margin: 0 0 0.6rem;
+}
+
+.resource h4 {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  line-height: 1.25;
+  font-size: 1.2rem;
+  margin: 0 0 0.35rem;
+}
+
+.resource h4 a {
+  text-decoration: none;
+}
+
+.resource h4 a:hover {
+  text-decoration: underline;
+}
+
+.resource-group#crisis {
+  scroll-margin-top: 1rem;
+}
+
+.resource-group,
+.resource-group h2 {
+  scroll-margin-top: 1rem;
+}
+
+/* "Who can write here" note */
+.who-note {
+  margin: 0 0 1.5rem;
+  max-width: 42rem;
+}
+
+.who-note h2 {
+  font-size: 1.25rem;
+  margin-top: 0;
+}
+
+.note-lang {
+  margin: 0 0 0.6rem;
+  font-size: 0.95rem;
+  font-style: italic;
+  color: var(--ink-soft);
+}
+
+/* Video transcript */
+.transcript {
+  margin-top: 0.9rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.transcript summary {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.35rem 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  color: var(--terracotta);
+}
+
+.transcript[open] summary {
+  border-bottom: 1px solid var(--line);
+}
+
+.transcript-body {
+  padding: 0.9rem 1.1rem 1.1rem;
+}
+
+.transcript-body p {
+  margin: 0 0 0.6rem;
+  color: var(--ink-soft);
+}
+
+.transcript-body p:last-child {
+  margin-bottom: 0;
+}
+
+/* Form errors: not by color alone */
+.note-form textarea:user-invalid,
+.note-form input[type="text"]:user-invalid {
+  border-color: #8a1c1c;
+  border-width: 2px;
+  background-image: none;
+}
+
+.note-form input[type="checkbox"]:user-invalid {
+  outline: 3px solid #8a1c1c;
+  outline-offset: 2px;
+}
+
+.note-form .field-check input:user-invalid + label::after,
+.note-form .field:has(textarea:user-invalid) label::after {
+  content: " — please fill this in";
+  font-weight: 600;
+  color: #8a1c1c;
+}
+
+html[lang="es"] .note-form .field-check input:user-invalid + label::after,
+html[lang="es"] .note-form .field:has(textarea:user-invalid) label::after {
+  content: " — por favor completa esto";
+}
+
+/* Reduced motion: no smooth scrolling, no animation or transitions */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Bigger touch areas for stand-alone text links and the crisis banner links */
+.card p.mt a,
+.card .mt a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.crisis-banner a,
+a[aria-label*="988"] {
+  display: inline-block;
+  padding: 0.7rem 0.65rem;
+  margin: -0.7rem -0.65rem;
+}

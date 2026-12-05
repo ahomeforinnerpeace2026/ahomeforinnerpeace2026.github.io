@@ -4,11 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Resource hub — A Home for Inner Peace</title>
-  <meta name="description" content="Free, well-known national resources for crisis help, mental health, autism and neurodivergence, chronic illness, caregivers and families, and students.">
+  <meta name="description" content="Free, well-known national resources for crisis help (including lines for teens and young adults, and in Spanish), mental health, autism and neurodivergence, chronic illness, caregivers and families, and students.">
   <link rel="canonical" href="https://ahomeforinnerpeace2026.github.io/resources.html">
+  <link rel="alternate" hreflang="en" href="https://ahomeforinnerpeace2026.github.io/resources.html">
+  <link rel="alternate" hreflang="es" href="https://ahomeforinnerpeace2026.github.io/es/resources.html">
+  <link rel="alternate" hreflang="x-default" href="https://ahomeforinnerpeace2026.github.io/resources.html">
   <meta name="theme-color" content="#f3ebe1">
   <meta property="og:title" content="Resource hub — A Home for Inner Peace">
-  <meta property="og:description" content="Free, well-known national resources for crisis help, mental health, autism and neurodivergence, chronic illness, caregivers and families, and students.">
+  <meta property="og:description" content="Free, well-known national resources for crisis help (including lines for teens and young adults, and in Spanish), mental health, autism and neurodivergence, chronic illness, caregivers and families, and students.">
   <meta property="og:url" content="https://ahomeforinnerpeace2026.github.io/resources.html">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://ahomeforinnerpeace2026.github.io/assets/og-image.png">
@@ -17,9 +20,10 @@
   <meta property="og:image:alt" content="A Home for Inner Peace — A free online community of care">
   <meta property="og:site_name" content="A Home for Inner Peace">
   <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="es_LA">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Resource hub — A Home for Inner Peace">
-  <meta name="twitter:description" content="Free, well-known national resources for crisis help, mental health, autism and neurodivergence, chronic illness, caregivers and families, and students.">
+  <meta name="twitter:description" content="Free, well-known national resources for crisis help (including lines for teens and young adults, and in Spanish), mental health, autism and neurodivergence, chronic illness, caregivers and families, and students.">
   <meta name="twitter:image" content="https://ahomeforinnerpeace2026.github.io/assets/og-image.png">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -39,10 +43,9 @@
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
-  <div class="crisis-banner">
-    If you are in crisis, call or text <a href="https://988lifeline.org/">988</a>.
-    In an emergency, call 911. This site is not a substitute for professional or emergency care.
-  </div>
+  <section class="crisis-banner" aria-label="If you need help now">
+    If you are in crisis, call or text <a href="https://988lifeline.org/" aria-label="988 Suicide and Crisis Lifeline website">988</a>. In an emergency, call 911. Teens and young adults: see the <a href="resources.html#teens">teen crisis lines</a>. This site is not a substitute for professional or emergency care.
+  </section>
   <header class="site-header">
     <div class="header-inner">
       <a class="wordmark" href="index.html">
@@ -61,10 +64,11 @@
           <li><a href="get-involved.html">Get involved</a></li>
         </ul>
       </nav>
+      <nav class="lang-switch" aria-label="Language"><span class="lang-current" lang="en" aria-current="true">English</span><span class="lang-sep" aria-hidden="true">|</span><a href="es/resources.html" lang="es" hreflang="es">Español</a></nav>
     </div>
   </header>
 
-  <main id="main">
+  <main id="main" tabindex="-1">
     <header class="page-header">
       <div class="wrap">
         <p class="eyebrow">Resource hub</p>
@@ -83,6 +87,12 @@
               <a class="start-card" href="#crisis">
                 <h3>I’m in crisis right now</h3>
                 <p>Crisis lines and emergency help, including 988 and 911.</p>
+              </a>
+            </li>
+            <li>
+              <a class="start-card" href="#teens">
+                <h3>I’m a teen or young adult</h3>
+                <p>Crisis lines made for young people, like Teen Line and The Trevor Project.</p>
               </a>
             </li>
             <li>
@@ -121,6 +131,7 @@
         <p class="section-intro">Links open in a new tab. This list focuses on U.S. national resources.</p>
         <ul class="jump-nav" aria-label="Resource categories">
           <li><a href="#crisis">Crisis help</a></li>
+          <li><a href="#teens">Teens and young adults</a></li>
           <li><a href="#mental-health">Mental health</a></li>
           <li><a href="#neurodivergence">Autism and neurodivergence</a></li>
           <li><a href="#chronic-illness">Chronic illness</a></li>
@@ -135,7 +146,8 @@
             <li class="resource">
               <h3><a href="https://988lifeline.org/" rel="noopener noreferrer" target="_blank">988 Suicide &amp; Crisis Lifeline <span class="external-note">(opens in a new tab)</span></a></h3>
               <p>24/7 support for people in suicidal crisis or emotional distress, and for loved ones who are worried about them.</p>
-              <p class="contact">Call or text 988</p>
+              <p class="contact">Call or text 988, or chat at <a href="https://988lifeline.org/chat/" rel="noopener noreferrer" target="_blank">988lifeline.org/chat</a></p>
+              <p>Spanish: call 988 and press 2, or text AYUDA to 988. See the <a href="https://988lifeline.org/es/inicio/" rel="noopener noreferrer" target="_blank" lang="es" hreflang="es">988 en español</a> site.</p>
             </li>
             <li class="resource">
               <h3>Emergency services</h3>
@@ -146,6 +158,7 @@
               <h3><a href="https://www.crisistextline.org/" rel="noopener noreferrer" target="_blank">Crisis Text Line <span class="external-note">(opens in a new tab)</span></a></h3>
               <p>Free, 24/7 crisis support over text with a trained volunteer counselor.</p>
               <p class="contact">Text HOME to 741741</p>
+              <p>Spanish: text AYUDA to 741741. See <a href="https://www.crisistextline.org/es/" rel="noopener noreferrer" target="_blank" lang="es" hreflang="es">Crisis Text Line en español</a>.</p>
             </li>
             <li class="resource">
               <h3><a href="https://www.samhsa.gov/find-help/helplines/national-helpline" rel="noopener noreferrer" target="_blank">SAMHSA National Helpline <span class="external-note">(opens in a new tab)</span></a></h3>
@@ -157,12 +170,29 @@
               <p>Confidential support for veterans, service members, National Guard and Reserve members, and their families.</p>
               <p class="contact">Call 988, then press 1, or text 838255</p>
             </li>
-            <li class="resource">
-              <h3><a href="https://www.thetrevorproject.org/" rel="noopener noreferrer" target="_blank">The Trevor Project <span class="external-note">(opens in a new tab)</span></a></h3>
-              <p>24/7 crisis intervention and suicide prevention for LGBTQ+ young people.</p>
-              <p>Visit the site for call, text, and chat options.</p>
-            </li>
           </ul>
+
+          <div class="subgroup" id="teens" role="group" aria-labelledby="teens-heading">
+            <h3 id="teens-heading">Crisis lines for teens and young adults</h3>
+            <p class="section-intro">These lines are made with young people in mind. You can also call or text 988 at any age.</p>
+            <ul class="resource-list">
+            <li class="resource">
+              <h4><a href="https://www.teenline.org/" rel="noopener noreferrer" target="_blank">Teen Line <span class="external-note">(opens in a new tab)</span></a></h4>
+              <p>Talk or text with a trained teen listener, supervised by adult mental health professionals. For young people up to age 19; if you are older than 19, call or text 988. Support is in English only.</p>
+              <p class="contact">Call (800) 852-8336, 6 p.m. to 10 p.m. Pacific time, every night</p>
+              <p class="contact">Text TEEN to 839863, 6 p.m. to 9 p.m. Pacific time</p>
+              <p>Outside those hours, calls are answered by adult crisis counselors, 24/7.</p>
+            </li>
+            <li class="resource">
+              <h4><a href="https://www.thetrevorproject.org/get-help/" rel="noopener noreferrer" target="_blank">The Trevor Project <span class="external-note">(opens in a new tab)</span></a></h4>
+              <p>Free, confidential, 24/7 crisis support for LGBTQ+ young people under 25, by phone, text, or chat.</p>
+              <p class="contact">Call 1-866-488-7386</p>
+              <p class="contact">Text START to 678-678</p>
+              <p class="contact">Chat online at <a href="https://www.thetrevorproject.org/get-help/" rel="noopener noreferrer" target="_blank">thetrevorproject.org/get-help</a></p>
+              <p>For deaf and hard of hearing callers, use TTY at 1-866-803-3699.</p>
+            </li>
+            </ul>
+          </div>
         </section>
 
         <section class="resource-group" id="mental-health" aria-labelledby="mental-health-heading">
@@ -305,11 +335,11 @@
       <div>
         <h2>A Home for Inner Peace</h2>
         <p>A free online community of care. Starting small, with the hope of growing into a physical home someday.</p>
-        <p>Contact: <a href="mailto:ahomeforinnerpeace2026@gmail.com">ahomeforinnerpeace2026@gmail.com</a></p>
+        <p>Contact: <a class="footer-email" href="mailto:ahomeforinnerpeace2026@gmail.com">ahomeforinnerpeace2026@gmail.com</a></p>
       </div>
       <div>
         <h2>If you need help now</h2>
-        <p>Call or text <a href="https://988lifeline.org/">988</a> for the Suicide &amp; Crisis Lifeline. Call 911 in an emergency. This website is not a substitute for professional or emergency care.</p>
+        <p>Call or text <a href="https://988lifeline.org/" aria-label="988 Suicide and Crisis Lifeline website">988</a> for the Suicide &amp; Crisis Lifeline. Call 911 in an emergency. This website is not a substitute for professional or emergency care.</p>
       </div>
     </div>
     <div class="wrap footer-bottom">

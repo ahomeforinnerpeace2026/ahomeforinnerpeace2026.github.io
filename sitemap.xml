@@ -1,43 +1,127 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://ahomeforinnerpeace2026.github.io/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahomeforinnerpeace2026.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ahomeforinnerpeace2026.github.io/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahomeforinnerpeace2026.github.io/"/>
     <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://ahomeforinnerpeace2026.github.io/about.html</loc>
+    <loc>https://ahomeforinnerpeace2026.github.io/resources.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahomeforinnerpeace2026.github.io/resources.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ahomeforinnerpeace2026.github.io/es/resources.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahomeforinnerpeace2026.github.io/resources.html"/>
     <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://ahomeforinnerpeace2026.github.io/community.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahomeforinnerpeace2026.github.io/community.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ahomeforinnerpeace2026.github.io/es/community.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahomeforinnerpeace2026.github.io/community.html"/>
     <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://ahomeforinnerpeace2026.github.io/resources.html</loc>
+    <loc>https://ahomeforinnerpeace2026.github.io/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahomeforinnerpeace2026.github.io/about.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ahomeforinnerpeace2026.github.io/es/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahomeforinnerpeace2026.github.io/about.html"/>
     <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://ahomeforinnerpeace2026.github.io/get-involved.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahomeforinnerpeace2026.github.io/get-involved.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ahomeforinnerpeace2026.github.io/es/get-involved.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahomeforinnerpeace2026.github.io/get-involved.html"/>
     <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://ahomeforinnerpeace2026.github.io/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahomeforinnerpeace2026.github.io/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ahomeforinnerpeace2026.github.io/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahomeforinnerpeace2026.github.io/privacy.html"/>
     <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://ahomeforinnerpeace2026.github.io/thank-you.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahomeforinnerpeace2026.github.io/thank-you.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ahomeforinnerpeace2026.github.io/es/thank-you.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahomeforinnerpeace2026.github.io/thank-you.html"/>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://ahomeforinnerpeace2026.github.io/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahomeforinnerpeace2026.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ahomeforinnerpeace2026.github.io/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahomeforinnerpeace2026.github.io/"/>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://ahomeforinnerpeace2026.github.io/es/resources.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahomeforinnerpeace2026.github.io/resources.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ahomeforinnerpeace2026.github.io/es/resources.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahomeforinnerpeace2026.github.io/resources.html"/>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://ahomeforinnerpeace2026.github.io/es/community.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahomeforinnerpeace2026.github.io/community.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ahomeforinnerpeace2026.github.io/es/community.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahomeforinnerpeace2026.github.io/community.html"/>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://ahomeforinnerpeace2026.github.io/es/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahomeforinnerpeace2026.github.io/about.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ahomeforinnerpeace2026.github.io/es/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahomeforinnerpeace2026.github.io/about.html"/>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://ahomeforinnerpeace2026.github.io/es/get-involved.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahomeforinnerpeace2026.github.io/get-involved.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ahomeforinnerpeace2026.github.io/es/get-involved.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahomeforinnerpeace2026.github.io/get-involved.html"/>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://ahomeforinnerpeace2026.github.io/es/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahomeforinnerpeace2026.github.io/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ahomeforinnerpeace2026.github.io/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahomeforinnerpeace2026.github.io/privacy.html"/>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ahomeforinnerpeace2026.github.io/es/thank-you.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahomeforinnerpeace2026.github.io/thank-you.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ahomeforinnerpeace2026.github.io/es/thank-you.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahomeforinnerpeace2026.github.io/thank-you.html"/>
     <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.3</priority>
