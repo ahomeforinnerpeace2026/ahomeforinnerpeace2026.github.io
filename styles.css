@@ -1325,3 +1325,46 @@ a[aria-label*="988"] {
   padding: 0.7rem 0.65rem;
   margin: -0.7rem -0.65rem;
 }
+
+/* A.HOME.2026 acronym */
+.wordmark-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.2rem 0.45rem;
+  margin-top: 0.15rem;
+}
+
+.wordmark-text .brand-acronym,
+.site-footer .brand-acronym {
+  display: inline-block;
+  padding: 0.08rem 0.5rem;
+  border-radius: 999px;
+  font-family: var(--font-sans);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.07em;
+  line-height: 1.45;
+  white-space: nowrap;
+}
+
+.wordmark-text .brand-acronym {
+  background: var(--sage-soft);
+  color: var(--sage);
+  border: 1px solid #c3d2c5;
+}
+
+.site-footer .brand-acronym-footer {
+  margin-left: 0.3rem;
+  vertical-align: 0.12em;
+  background: rgba(240, 197, 106, 0.14);
+  color: #f0c9a0;
+  border: 1px solid rgba(240, 201, 160, 0.45);
+}
+
+@media (max-width: 420px) {
+  .wordmark-text .brand-acronym {
+    font-size: 0.64rem;
+    padding: 0.06rem 0.42rem;
+  }
+}
