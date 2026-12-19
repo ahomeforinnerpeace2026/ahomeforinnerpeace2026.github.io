@@ -1368,3 +1368,129 @@ a[aria-label*="988"] {
     padding: 0.06rem 0.42rem;
   }
 }
+
+/* TikTok videos section */
+.tiktok-section {
+  scroll-margin-top: 7rem;
+}
+
+.tiktok-section .videos-alt {
+  font-weight: 500;
+  font-size: 0.72em;
+  color: var(--ink-soft);
+}
+
+.tiktok-grid {
+  display: grid;
+  gap: 1.25rem;
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: center;
+  align-items: start;
+}
+
+@media (min-width: 720px) {
+  .tiktok-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .tiktok-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.tiktok-item {
+  width: 100%;
+  max-width: 325px;
+  min-width: 0;
+}
+
+.tiktok-item .tiktok-embed {
+  margin: 0 !important;
+  width: 100% !important;
+  max-width: 325px !important;
+  min-width: 0 !important;
+}
+
+.tiktok-item .tiktok-embed iframe {
+  max-width: 100%;
+  border-radius: var(--radius);
+}
+
+.tiktok-follow {
+  margin: 1.75rem 0 0;
+  text-align: center;
+}
+
+/* Fallback shown until TikTok's embed script replaces it (and if it cannot load) */
+.tiktok-item .tiktok-embed .tiktok-fallback {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 0.75rem 0.75rem 0.9rem;
+  box-shadow: 0 4px 16px rgba(36, 28, 22, 0.04);
+  text-align: center;
+}
+
+.tiktok-poster {
+  position: relative;
+  display: block;
+  border-radius: calc(var(--radius) - 0.4rem);
+  overflow: hidden;
+  background: var(--bg-deep);
+}
+
+.tiktok-poster img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 9 / 16;
+  object-fit: cover;
+}
+
+.tiktok-play {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 3.6rem;
+  height: 3.6rem;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: rgba(255, 249, 243, 0.92);
+  box-shadow: 0 4px 14px rgba(36, 28, 22, 0.25);
+}
+
+.tiktok-play::after {
+  content: "";
+  position: absolute;
+  left: 54%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  border-style: solid;
+  border-width: 0.7rem 0 0.7rem 1.15rem;
+  border-color: transparent transparent transparent var(--terracotta);
+}
+
+.tiktok-caption {
+  margin: 0.75rem 0 0.2rem;
+  font-family: var(--font-serif);
+  font-size: 1.08rem;
+  color: var(--ink);
+}
+
+.tiktok-caption strong {
+  display: block;
+  font-weight: 600;
+}
+
+.tiktok-date {
+  display: block;
+  font-family: var(--font-sans);
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+}
+
+.tiktok-watch {
+  margin: 0.2rem 0 0;
+}
